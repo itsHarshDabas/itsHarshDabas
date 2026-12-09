@@ -134,7 +134,7 @@ def hero():
         f'<circle class="rec" cx="46" cy="34" r="5" fill="{RED}"/>'
         + T(60, 39, "REC", "m", 14, WHITE, ls=2)
         + T(104, 39, "SCENE 01  ·  TAKE 37", "m", 14, GREY, ls=1)
-        + T(W - 44, 39, "2.39:1  ·  24 FPS  ·  REEL 01/07", "m", 14, GREY, "end", 1)
+        + T(W - 44, 39, "2.39:1  ·  24 FPS  ·  REEL 01/04", "m", 14, GREY, "end", 1)
         + "</g>"
     )
     bottom_bar = (
@@ -825,11 +825,8 @@ def main():
     reels = [
         (1, "THE PREMIERE", "GRACEOS  ·  AN AI-NATIVE ARCH DISTRO"),
         (2, "NOW SHOWING", "AGENTS  ·  RUNTIMES  ·  TOOLS"),
-        (3, "THE ARCHIVE", "EARLIER WORK & EXPERIMENTS"),
-        (4, "IN POST-PRODUCTION", "PRIVATE BUILDS  ·  WALKTHROUGHS ON REQUEST"),
-        (5, "CAMEOS", "OPEN SOURCE CONTRIBUTIONS"),
-        (6, "CAST & CREW", "THE STACK"),
-        (7, "BOX OFFICE", "LIVE NUMBERS  ·  REDRAWN DAILY"),
+        (3, "CAST & CREW", "THE STACK"),
+        (4, "BOX OFFICE", "LIVE NUMBERS  ·  REDRAWN DAILY"),
     ]
     for n, t, c in reels:
         out[f"reel-{n:02d}.svg"] = divider(n, t, c)
