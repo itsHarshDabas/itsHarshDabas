@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "backgroundColor": "#060a13",
+  "foregroundColor": "#c9d3e6",
+  "strongColor": "#a9cdff",
+  "weakColor": "#5c667c",
+  "radarColor": "#4c8dff",
+  "growingAnimation": true,
+  "contribColors": ["#0f1729", "#1a3f8c", "#2152b8", "#4c8dff", "#a9cdff"],
+  "fileName": "profile-cinema.svg"
+}

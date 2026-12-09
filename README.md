@@ -1,197 +1,176 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:7f00ff,100:e100ff&height=200&section=header&text=Harsh%20Dabas&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Systems%20Builder%20%E2%80%A2%20Distro%20Tinkerer&descAlignY=58&descSize=18&animation=fadeIn" alt="Harsh Dabas" width="100%" />
-</p>
+<a href="https://harshdabas.is-a.dev">
+  <img src="./assets/hero.svg" width="100%" alt="Harsh Dabas. AI engineer, systems builder, distro tinkerer. B.Tech CSE (AI and ML) at KRMU, Google Student Ambassador, open to internships." />
+</a>
 
 <p align="center">
-  <a href="https://github.com/itsHarshDabas">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=C792EA&center=true&vCenter=true&width=640&lines=Building+LearnOS+%E2%80%94+a+study+workspace+for+friends;Running+many+AI+agents+at+once+with+QuantaFlow;Shipping+GraceOS+%E2%80%94+an+AI-native+Arch+distro;ACI+Engine+%E2%80%94+a+game+engine+made+of+characters;Shipped+Cloudspin+%E2%80%94+a+music+player+under+a+living+sky;Local-first+LLMs%2C+RAG+%26+agent+runtimes" alt="Typing intro" />
-  </a>
+  <a href="https://harshdabas.is-a.dev"><img src="./assets/ticket-portfolio.svg" width="170" alt="Portfolio: harshdabas.is-a.dev" /></a>
+  <a href="https://www.linkedin.com/in/harsh-dabas-89742b381/"><img src="./assets/ticket-linkedin.svg" width="170" alt="LinkedIn" /></a>
+  <a href="mailto:harshdabas1314@gmail.com"><img src="./assets/ticket-email.svg" width="170" alt="Email: harshdabas1314@gmail.com" /></a>
+  <a href="https://leetcode.com/u/Harsh3456D/"><img src="./assets/ticket-leetcode.svg" width="170" alt="LeetCode: Harsh3456D" /></a>
+  <a href="https://instagram.com/_not.too.harsh"><img src="./assets/ticket-instagram.svg" width="170" alt="Instagram: @_not.too.harsh" /></a>
 </p>
 
-<p align="center">
-  <a href="https://harshdabas.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-harshdabas.is--a.dev-12a294?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/harsh-dabas-89742b381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/_not.too.harsh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:harshdabas1314@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=itsHarshDabas&style=for-the-badge&color=7f00ff&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+```text
+               COLD OPEN
 
----
+INT. BEDROOM, BAHADURGARH - 2:47 AM
 
-## 🧠 About me
+Two laptops glow on one desk. The
+left one runs Arch. The right one
+is building it.
 
-```ts
-const harsh = {
-  role:        "AI / ML engineer & systems builder",
-  buildingNow: ["LearnOS", "GraceOS", "QuantaFlow", "ACI Engine"],
-  obsessions:  ["multi-agent orchestration", "local-first AI", "Linux desktops", "game engines"],
-  toolbox:     ["Python", "TypeScript", "C++", "PyTorch", "FastAPI", "Qdrant", "PostgreSQL"],
-  learning:    ["DSA in C++", "deeper ML theory", "QML / Qt"],
-  vibe:        "if it runs locally and respects privacy, I'm interested",
-};
+HARSH, second-year CSE (AI & ML),
+watches an ISO crawl towards 100%.
+
+                HARSH
+      (to nobody, to everybody)
+   One more build. Then I'll sleep.
+
+On the left laptop, a local model
+answers before he finishes the
+question. In a terminal, a vinyl
+starts spinning under a pixel sky.
+
+                             CUT TO:
 ```
 
----
+**Logline.** A student who builds the whole stack: a Linux distro and its desktop, the runtime that runs local models on it, and the agents that work inside it. In a GSoC mentorship programme ahead of GSoC '27, starting competitive programming, and **open to internships**.
 
-## 🚀 What I'm building
+<br/>
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🐧 <a href="https://github.com/itsHarshDabas/GraceOS">GraceOS</a></h3>
-      <p>An <b>Arch-based, AI-native OS</b> for AI/ML developers. It boots into <b>Grace Candyland</b>, its own desktop built on Hyprland and Quickshell, with <b>Ask Grace</b> (a local AI you can ask from the bar) and <b>Grace Settings</b> built in. It ships with its own apps: the <b>CherryCola</b> local LLM runtime, the <b>CottonCandy</b> browser, the <b>ToffeeTwirl</b> IDE with Grace Agents, and the <b>CandySole</b> terminal.</p>
-      <p><a href="https://github.com/itsHarshDabas/GraceOS/releases/latest">Download the ISO</a> &nbsp;·&nbsp; or install <a href="https://github.com/itsHarshDabas/grace-candyland">Grace Candyland</a> on the Arch system you already have</p>
-      <a href="https://github.com/itsHarshDabas/GraceOS"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/graceos-desktop.png" alt="The Grace Candyland desktop on GraceOS" width="100%" /></a>
-      <br/>
-      <a href="https://github.com/itsHarshDabas/CottonCandy-Browser"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/cottoncandy.png" alt="CottonCandy browser" width="32%" /></a>
-      <a href="https://github.com/itsHarshDabas/grace-candyland"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/candysole.png" alt="CandySole terminal" width="32%" /></a>
-      <a href="https://github.com/itsHarshDabas/ToffeeTwirl-IDE"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/toffeetwirl.png" alt="ToffeeTwirl IDE" width="32%" /></a>
-      <br/>
-      <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
-      <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
-      <img src="https://img.shields.io/badge/Quickshell-e100ff?style=flat-square" />
-      <img src="https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white" />
-      <img src="https://img.shields.io/badge/local_AI-2ea44f?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/itsHarshDabas/Cortex-Council">Cortex Council</a></h3>
-      <p>An <b>AI parliament</b>. ChatGPT, Gemini, Claude, local models and coding CLIs deliberate, cross-examine each other and converge on one evidence-backed plan. Tools execute only after <i>the Architect</i> approves, independent reviewers verify the result, and every step lands in a tamper-evident audit log.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/multi--agent-7f00ff?style=flat-square" />
-      <img src="https://img.shields.io/badge/local--first-2ea44f?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌦️ <a href="https://github.com/itsHarshDabas/Cloudspin">Cloudspin</a></h3>
-      <p>A <b>terminal music player under a living sky</b>. The sky changes with the song, and your city's weather is written across the horizon.</p>
-      <p><code>pipx install cloudspin</code> &nbsp;·&nbsp; <code>npx cloudspin --demo</code></p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Textual-TUI-5a5fff?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍭 <a href="https://github.com/itsHarshDabas/grace-candyland">Grace Candyland</a></h3>
-      <p>The GraceOS desktop: <b>Hyprland tiling + a Quickshell shell</b>. Installable on any distro, not just GraceOS.</p>
-      <img src="https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white" />
-      <img src="https://img.shields.io/badge/Quickshell-e100ff?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🍒 <a href="https://github.com/itsHarshDabas/CherryCola">CherryCola</a> · 🍬 <a href="https://github.com/itsHarshDabas/CottonCandy-Browser">CottonCandy</a></h3>
-      <p><b>CherrySoda</b> is the local-model agent runtime for GraceOS (Ollama or LM Studio). <b>CottonCandy</b> is its Chromium-based browser, built on Qt 6 + QtWebEngine via PySide6.</p>
-      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-      <img src="https://img.shields.io/badge/Qt_6-41CD52?style=flat-square&logo=qt&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/itsHarshDabas/QuantaFlow">QuantaFlow</a></h3>
-      <p>A <b>local control room for AI agents</b>. Define an agent once, hand it jobs and run many in parallel across Claude Code, Codex, OpenCode, Gemini CLI and Kilo Code, each in its own workspace with risky actions gated.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/ACP-12a294?style=flat-square" />
-      <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 <a href="https://github.com/itsHarshDabas/aci-engine">ACI Engine</a></h3>
-      <p>A <b>game engine where everything on screen is a character in a grid</b>. Browser editor with scene view, inspector, tile + sprite painters and an animation timeline, and AI agents that build alongside you.</p>
-      <p><code>npx aci-engine</code></p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/zero_deps-1b2124?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🦎 <a href="https://github.com/itsHarshDabas/HearthLight">HearthLight</a></h3>
-      <p><b>Your own AI, running at home.</b> A local gateway that turns LM Studio + ComfyUI on your PC into one authenticated, OpenAI-compatible API, plus an Android chat app to use it from anywhere.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎲 <a href="https://github.com/itsHarshDabas/RuneBorne">RuneBorne</a> · 🛡️ <a href="https://github.com/itsHarshDabas/Agentic-Security-Skill">Agentic Security Skill</a></h3>
-      <p><b>RuneBorne</b> is a free all-in-one D&amp;D 2024 table toolkit (<a href="https://runeborne.vercel.app">play it</a>). <b>Agentic Security Skill</b> audits a repo with real security tools through a scope-enforcing engine and writes honest reports.</p>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/Claude_Code_plugin-D97757?style=flat-square" />
-    </td>
-  </tr>
-</table>
+<img src="./assets/reel-01.svg" width="100%" alt="Reel 01: The Premiere. GraceOS, an AI-native Arch distro." />
 
-### 🔒 Private builds
+<a href="https://github.com/itsHarshDabas/GraceOS">
+  <img src="./assets/premiere-graceos.svg" width="100%" alt="GraceOS: an Arch-based, AI-native OS for AI/ML developers, booting into the Grace Candyland desktop. Starring CherryColaLLM, CottonCandy, ToffeeTwirl and CandySole." />
+</a>
+
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/CottonCandy-Browser"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/cottoncandy.png" width="32%" alt="CottonCandy, the GraceOS browser" /></a>
+  <a href="https://github.com/itsHarshDabas/grace-candyland"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/candysole.png" width="32%" alt="CandySole, the GraceOS terminal" /></a>
+  <a href="https://github.com/itsHarshDabas/ToffeeTwirl-IDE"><img src="https://raw.githubusercontent.com/itsHarshDabas/GraceOS/main/docs/screenshots/toffeetwirl.png" width="32%" alt="ToffeeTwirl, the GraceOS IDE" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/GraceOS/releases/latest"><b>Download the ISO</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/itsHarshDabas/grace-candyland">Grace Candyland</a> (install the desktop on any Arch) &nbsp;·&nbsp;
+  <a href="https://github.com/itsHarshDabas/CherryColaLLM">CherryColaLLM</a> &nbsp;·&nbsp;
+  <a href="https://github.com/itsHarshDabas/CottonCandy-Browser">CottonCandy</a> &nbsp;·&nbsp;
+  <a href="https://github.com/itsHarshDabas/ToffeeTwirl-IDE">ToffeeTwirl</a>
+</p>
+
+<br/>
+
+<img src="./assets/reel-02.svg" width="100%" alt="Reel 02: Now Showing. Agents, runtimes and tools." />
+
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/Cortex-Council"><img src="./assets/poster-cortex-council.svg" width="48.5%" alt="Cortex Council: an AI parliament where models debate, an Architect approves, and every step is audited." /></a>
+  <a href="https://github.com/itsHarshDabas/QuantaFlow"><img src="./assets/poster-quantaflow.svg" width="48.5%" alt="QuantaFlow: a control room for AI agents, many jobs across many harnesses behind one approval gate." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/HeyAgent"><img src="./assets/poster-heyagent.svg" width="48.5%" alt="HeyAgent: say Hey Claude and talk to your coding agents out loud, with local voices." /></a>
+  <a href="https://github.com/itsHarshDabas/CherryColaLLM"><img src="./assets/poster-cherrycolallm.svg" width="48.5%" alt="CherryColaLLM: the local model runtime under GraceOS, on Ollama, llama.cpp or LM Studio." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/Cloudspin"><img src="./assets/poster-cloudspin.svg" width="48.5%" alt="Cloudspin: a terminal music player under a living sky that changes with the song." /></a>
+  <a href="https://github.com/itsHarshDabas/aci-engine"><img src="./assets/poster-aci-engine.svg" width="48.5%" alt="ACI Engine: a game engine where everything on screen is a character in a grid." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/HearthLight"><img src="./assets/poster-hearthlight.svg" width="48.5%" alt="HearthLight: your own AI running at home, one private API plus an Android app." /></a>
+  <a href="https://github.com/itsHarshDabas/followsing"><img src="./assets/poster-followsing.svg" width="48.5%" alt="FollowSing: karaoke where the music follows the singer." /></a>
+</p>
+
+<br/>
+
+<img src="./assets/reel-03.svg" width="100%" alt="Reel 03: The Archive. Earlier work and experiments." />
+
+| Title | Logline |
+| --- | --- |
+| [**RuneBorne**](https://github.com/itsHarshDabas/RuneBorne) | A free all-in-one D&D 2024 table toolkit. [Play it](https://runeborne.vercel.app)<br/><sub>TypeScript · React</sub> |
+| [**Agentic Security Skill**](https://github.com/itsHarshDabas/Agentic-Security-Skill) | Audits a repo with real security tools through a scope-enforcing engine, then writes an honest report<br/><sub>Python · Claude Code plugin</sub> |
+| [**Quanta-Wrapper**](https://github.com/itsHarshDabas/Quanta-Wrapper) | OpenAI-compatible bridge for local AI CLIs, with client-side tool calling<br/><sub>FastAPI · Python</sub> |
+| [**Nand2Tetris**](https://github.com/itsHarshDabas/nand2tetris-Harshdabas-2501730061) | Building a computer from NAND gates up<br/><sub>HDL · Hack</sub> |
+| [**Data Dictionary Agent**](https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent) | Connect a database, auto-document it, query it in plain English<br/><sub>Gemini · Python · SQL</sub> |
+| [**DocuQuiz AI Engine**](https://github.com/itsHarshDabas/semantic-pdf-assessment-api) | Async API that turns PDFs into topic quizzes via semantic retrieval<br/><sub>FastAPI · Qdrant · Llama 3</sub> |
+| [**PDF-RAG-Engine**](https://github.com/itsHarshDabas/PDF-RAG-Engine) | Lightweight local RAG over PDFs<br/><sub>Qdrant · Embeddings</sub> |
+| [**Vector-Search-CLI**](https://github.com/itsHarshDabas/Vector-Search-CLI) | Local semantic search over your own notes<br/><sub>SentenceTransformers · Qdrant</sub> |
+| [**VibeCheck**](https://github.com/itsHarshDabas/VibeCheck) | Privacy-first desktop sentinel that draws your fatigue as a 3D neon ribbon<br/><sub>TypeScript · 3D</sub> |
+| [**Mental-Health-Detection**](https://github.com/itsHarshDabas/Mental-Health-Detection-Model) | NLP model that flags early indicators of anxiety and depression<br/><sub>NLP · Python</sub> |
+
+<details>
+<summary><b>Extended cut</b> &nbsp;(more from the vault)</summary>
+<br/>
+
+| Title | Logline |
+| --- | --- |
+| [**Face-Recognition-CV**](https://github.com/itsHarshDabas/Face-Recognition-CV) | Live face, gender and emotion recognition<br/><sub>OpenCV · MediaPipe · CNN</sub> |
+| [**Hate-Speech-Detection**](https://github.com/itsHarshDabas/Hate-Speech-Detection-Model) | SGD classifier with a human-in-the-loop CLI<br/><sub>scikit-learn</sub> |
+| [**Image-Detection**](https://github.com/itsHarshDabas/Image-Detection-model) | Image classifier on a pre-trained ResNet101<br/><sub>PyTorch</sub> |
+| [**Grid-Deviation-Prediction**](https://github.com/itsHarshDabas/Grid-Deviation-Prediction-model) | Predicts grid deviation from historical data<br/><sub>Python · ML</sub> |
+| [**ShopSphere**](https://github.com/itsHarshDabas/shopsphere) | E-commerce and inventory API with atomic stock, JWT rotation, RBAC and live events (team capstone)<br/><sub>Node · Express · MongoDB</sub> |
+| [**ZetaInc**](https://github.com/itsHarshDabas/ZetaInc) | Social tech-news app with streaks, discussions and stories<br/><sub>Flutter · Django · Supabase</sub> |
+| [**ArbiterQ**](https://github.com/itsHarshDabas/ArbiterQ) | Full-stack platform for academic Q&A and collaboration<br/><sub>HTML · Python</sub> |
+| [**Project L&F**](https://github.com/itsHarshDabas/Project-L-F) | Reunites students with things they lost on campus<br/><sub>Web · Python</sub> |
+| [**Daily Notebook**](https://github.com/itsHarshDabas/daily-notebook) | Daily life tracker<br/><sub>TypeScript</sub> |
+| [**Campus Energy Dashboard**](https://github.com/itsHarshDabas/campus-energy-dashboard-HarshDabas) | Campus power-usage dashboard<br/><sub>pandas · Matplotlib</sub> |
+| [**DSA**](https://github.com/itsHarshDabas/DSA) | How time complexity plays out across environments<br/><sub>Python · Jupyter</sub> |
+| [**GitHub-Commit-Painter**](https://github.com/itsHarshDabas/GitHub-Commit-Painter) | Paints patterns onto the contribution graph<br/><sub>JavaScript</sub> |
+| [**QR-Code-Generator**](https://github.com/itsHarshDabas/QR-Code-Generator) | QR codes from a CLI or a small app<br/><sub>Python</sub> |
+
+</details>
+
+<br/>
+
+<img src="./assets/reel-04.svg" width="100%" alt="Reel 04: In Post-Production. Private builds, walkthroughs on request." />
 
 Not public (yet), but very real. Happy to give a walkthrough.
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **LearnOS** | Invite-only learning workspace for friends: notes, document study, quizzes, spaced repetition, planner, optional AI | FastAPI · React · Expo · Supabase |
-| **Project X** | Story RPG for the terminal and browser: a 13-area city, turn-based battles, cooking, procedural music, pixel art drawn in code | Python · Textual |
-| **Faculty Inspection System V** | Face-recognition attendance with a burst-capture → quality-gate → GPU pipeline and live WebSocket events | FastAPI · React 19 · PostgreSQL |
-| **ShopSphere** | E-commerce + inventory API with atomic stock, JWT rotation, RBAC and Socket.IO events (team capstone) | Node · Express · MongoDB |
-| **KcalPro** | Android calorie + macro tracker: type or snap a meal, AI estimates it, data stays on the phone | React Native · Expo |
+| Title | Logline |
+| --- | --- |
+| **LearnOS** | Invite-only learning workspace for friends: notes, document study, quizzes, flashcards, a planner, optional AI<br/><sub>FastAPI · React · Expo · Supabase</sub> |
+| **Zyphr Agent Harness** | My own harness for running AI agents: the loop, the tools, the guardrails<br/><sub>Agents · tooling</sub> |
+| **Faculty Inspection System V** | Face-recognition attendance with a burst-capture, quality-gate, GPU pipeline and live WebSocket events<br/><sub>FastAPI · React 19 · PostgreSQL</sub> |
+| **Sahayak Setu** | Smart India Hackathon build: a hyperlocal, on-demand home-services marketplace<br/><sub>SIH</sub> |
+| **ScamShield** | AI scam and fraud detector, built for a security hackathon<br/><sub>React · FastAPI</sub> |
+| **Project X** | Story RPG for the terminal and browser: a 13-area city, turn-based battles, cooking, procedural music<br/><sub>Python · Textual</sub> |
+| **KcalPro** | Android calorie and macro tracker: type or snap a meal, AI estimates it, data stays on the phone<br/><sub>React Native · Expo</sub> |
 
-### 🧪 More from the lab
+<br/>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**Quanta-Wrapper**](https://github.com/itsHarshDabas/Quanta-Wrapper) | OpenAI-compatible FastAPI bridge for local AI CLIs, with client-side tool calling | FastAPI · Python |
-| [**Intelligent Data Dictionary Agent**](https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent) | Natural-language-to-SQL: connect a database, auto-document it, query it in plain English | Gemini · Python · SQL |
-| [**DocuQuiz AI Engine**](https://github.com/itsHarshDabas/semantic-pdf-assessment-api) | Async API that turns PDFs into topic quizzes via semantic retrieval | FastAPI · Qdrant · Llama 3 |
-| [**PDF-RAG-Engine**](https://github.com/itsHarshDabas/PDF-RAG-Engine) | Lightweight local RAG over PDFs with a local vector store | Qdrant · Embeddings |
-| [**Vector-Search-CLI**](https://github.com/itsHarshDabas/Vector-Search-CLI) | Local semantic search for your personal notes | SentenceTransformers · Qdrant |
-| [**VibeCheck**](https://github.com/itsHarshDabas/VibeCheck) | Privacy-first desktop sentinel that visualizes fatigue as a 3D neon ribbon | TypeScript · 3D |
-| [**Mental-Health-Detection**](https://github.com/itsHarshDabas/Mental-Health-Detection-Model) | NLP model that flags early indicators of anxiety and depression | NLP · Python |
-| [**Face-Recognition-CV**](https://github.com/itsHarshDabas/Face-Recognition-CV) | Live face, gender and emotion recognition | OpenCV · MediaPipe · CNN |
-| [**ZetaInc**](https://github.com/itsHarshDabas/ZetaInc) | Social tech-news app with streaks, discussions and stories | Flutter · Django · Supabase |
-| [**Daily Notebook**](https://github.com/itsHarshDabas/daily-notebook) | Daily life tracker app | TypeScript |
+<img src="./assets/reel-05.svg" width="100%" alt="Reel 05: Cameos. Open source contributions." />
 
----
+| Production | My scene |
+| --- | --- |
+| [**is-a.dev**](https://github.com/is-a-dev/register) | Registered `harshdabas.is-a.dev`<br/><sub>2 PRs merged</sub> |
+| [**Chalk**](https://github.com/BeNikk/Chalk) (micro-blogging) | Live check for whether a handle is free during sign-up<br/><sub>2 PRs in review</sub> |
 
-## 🛠️ Tech stack
+Scouting codebases for **GSoC '27**: [IntelOwl](https://github.com/intelowlproject/IntelOwl) (Honeynet), [skpro](https://github.com/sktime/skpro) (sktime) and [API Dash](https://github.com/foss42/apidash). I also run a GSoC / C4GT prep circle for peers at KRMU.
 
-<p align="center">
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,dart,bash&theme=dark" />
-</p>
-<p align="center">
-  <b>AI / ML &amp; data</b><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" /><br/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-</p>
-<p align="center">
-  <b>Backend, web &amp; apps</b><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,react,vite,tailwind,flutter,qt&theme=dark" />
-</p>
-<p align="center">
-  <b>Data, cloud &amp; tooling</b><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,aws,vercel,netlify,docker,git,linux,arch&theme=dark" />
-</p>
-<p align="center">
-  <b>Design</b><br/>
-  <img src="https://skillicons.dev/icons?i=figma,ae&theme=dark" />
-</p>
+<br/>
 
----
+<img src="./assets/reel-06.svg" width="100%" alt="Reel 06: Cast and Crew. The stack." />
 
-## 📊 GitHub stats
+<img src="./assets/cast.svg" width="100%" alt="The stack. Languages: Python, TypeScript, JavaScript, C++, Java, Kotlin, Dart, Bash. AI and ML: PyTorch, TensorFlow, scikit-learn, OpenCV, Keras, pandas, NumPy, Hugging Face, Ollama. Backend and apps: FastAPI, Django, Flask, Node.js, React, Vite, Tailwind, Three.js, Flutter. Data and infra: PostgreSQL, Supabase, MongoDB, MySQL, Qdrant, Docker, Vercel, Netlify, Cloudflare. OS and tooling: Arch, Linux, Hyprland, Qt and QML, Git, GitHub Actions, Jetpack Compose, Android, Figma." />
+
+<br/>
+
+<img src="./assets/reel-07.svg" width="100%" alt="Reel 07: Box Office. Live numbers, redrawn daily." />
+
+<img src="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/box-office.svg" width="100%" alt="Box office: lifetime contributions, streaks, merged pull requests, stars and original repos, plus the last 52 weeks of activity and a language breakdown." />
+
+<img src="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/profile-cinema.svg" width="100%" alt="A year of contributions as a 3D skyline, with languages and totals" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
+</picture>
+
+<br/>
+
+<img src="./assets/end-credits.svg" width="100%" alt="End credits. Written, directed and debugged by Harsh Dabas. Filmed on location in Bahadurgarh, Haryana. To be continued." />
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/profile-night-rainbow.svg" alt="A year of contributions as a 3D skyline, with languages and totals" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=itsHarshDabas&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/itsHarshDabas/itsHarshDabas/output/snake.svg" alt="A snake eating my contribution graph" />
+  <img src="https://komarev.com/ghpvc/?username=itsHarshDabas&label=TICKETS%20SOLD&color=2152b8&style=flat-square" alt="Profile views" />
 </p>
 
----
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e100ff,50:7f00ff,100:0f0c29&height=120&section=footer" width="100%" />
+<!-- The artwork is generated: python scripts/build_assets.py (static) and scripts/box_office.py (daily, in CI). -->
