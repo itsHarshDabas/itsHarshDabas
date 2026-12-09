@@ -13,7 +13,7 @@
 ```text
                COLD OPEN
 
-INT. BEDROOM, BAHADURGARH - 2:47 AM
+INT. UNDISCLOSED LOCATION - 2:47 AM
 
 Two laptops glow on one desk. The
 left one runs Arch. The right one
@@ -167,7 +167,7 @@ Scouting codebases for **GSoC '27**: [IntelOwl](https://github.com/intelowlproje
 
 <br/>
 
-<img src="./assets/end-credits.svg" width="100%" alt="End credits. Written, directed and debugged by Harsh Dabas. Filmed on location in Bahadurgarh, Haryana. To be continued." />
+<img src="./assets/end-credits.svg" width="100%" alt="End credits. Written, directed and debugged by Harsh Dabas. Filmed at an undisclosed location. To be continued." />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=itsHarshDabas&label=TICKETS%20SOLD&color=2152b8&style=flat-square" alt="Profile views" />

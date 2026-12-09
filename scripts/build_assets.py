@@ -140,7 +140,7 @@ def hero():
     bottom_bar = (
         '<g class="lbb">'
         f'<rect y="{H - 64}" width="{W}" height="304" fill="#000" opacity=".94"/>'
-        + T(44, 571, "28.69°N  76.93°E  —  BAHADURGARH, IN", "m", 14, GREY, ls=1)
+        + T(44, 571, "LOCATION: [CLASSIFIED]", "m", 14, GREY, ls=1)
         + tc
         + "</g>"
     )
@@ -762,7 +762,7 @@ def cast():
 
 CREDITS = [
     ("WRITTEN, DIRECTED & DEBUGGED BY", "HARSH DABAS"),
-    ("FILMED ON LOCATION IN", "BAHADURGARH, HARYANA"),
+    ("FILMED ON LOCATION IN", "[CLASSIFIED]"),
     ("CAMERAS", "MSI CROSSHAIR 16 HX  ·  ASUS TUF"),
     ("OPERATING SYSTEM", "GRACEOS (OBVIOUSLY)"),
     ("SOUNDTRACK", "PLAYING IN CLOUDSPIN"),
