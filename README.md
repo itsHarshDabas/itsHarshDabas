@@ -1,5 +1,5 @@
 <a href="https://harshdabas.is-a.dev">
-  <img src="./assets/hero.svg" width="100%" alt="Harsh Dabas. AI engineer, systems builder, distro tinkerer. B.Tech CSE (AI and ML) at KRMU, Google Student Ambassador, open to internships." />
+  <img src="./assets/hero.svg" width="100%" alt="Harsh Dabas. AI engineer, systems builder, distro tinkerer. B.Tech CSE (AI and ML) at KRMU, former Google Student Ambassador, open to internships." />
 </a>
 
 <p align="center">
@@ -34,6 +34,10 @@
   <br/>
   <a href="https://github.com/itsHarshDabas/HearthLight"><img src="./assets/poster-hearthlight.svg" width="48.5%" alt="HearthLight: your own AI running at home, one private API plus an Android app." /></a>
   <a href="https://github.com/itsHarshDabas/followsing"><img src="./assets/poster-followsing.svg" width="48.5%" alt="FollowSing: karaoke where the music follows the singer." /></a>
+  <br/>
+  <a href="https://github.com/itsHarshDabas/voxfilm"><img src="./assets/poster-voxfilm.svg" width="32%" alt="VOXFILM: a path-traced renderer for voxel films, with shots written in C++." /></a>
+  <a href="https://github.com/itsHarshDabas/HeyRemote"><img src="./assets/poster-heyremote.svg" width="32%" alt="HeyRemote: run your PC's allowed scripts and AI agents from your phone, with no cloud between." /></a>
+  <a href="https://github.com/itsHarshDabas/CandyFloss"><img src="./assets/poster-candyfloss.svg" width="32%" alt="CandyFloss: a memory-light terminal web browser with real page layout and no JavaScript." /></a>
 </p>
 
 <p align="center">

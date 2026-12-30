@@ -113,7 +113,7 @@ def hero():
         + f'<path d="M{sub_x0 - 110:.0f} 433H{sub_x0 - 26:.0f}M{sub_x1 + 26:.0f} 433H{sub_x1 + 110:.0f}" stroke="{ICE}" stroke-opacity=".35"/>'
         + "</g>"
     )
-    info = T(640, 484, "B.TECH CSE (AI & ML) @ KRMU   ·   GOOGLE STUDENT AMBASSADOR '26   ·   OPEN TO INTERNSHIPS",
+    info = T(640, 484, "B.TECH CSE (AI & ML) @ KRMU   ·   FORMER GOOGLE STUDENT AMBASSADOR   ·   OPEN TO INTERNSHIPS",
              "m rise d4", 13.5, GREY, "middle", 2)
 
     # letterbox bars carry the HUD
@@ -620,6 +620,86 @@ def art_sing(rnd):
     return "".join(parts), "".join(css)
 
 
+def art_voxel(rnd):
+    parts, css = [], []
+    tw, th, bh = 26, 13, 26
+    ox, oy = 270, 178
+    heights = [[3, 2, 1, 1, 1], [2, 1, 1, 0, 0], [1, 1, 0, 0, 0], [1, 0, 0, 0, 1], [1, 0, 0, 1, 2]]
+
+    def cube(x, y, top, left, right, extra=""):
+        return (f'<g{extra}><path d="M{x} {y}l{tw} {th}l{-tw} {th}l{-tw} {-th}Z" fill="{top}"/>'
+                f'<path d="M{x - tw} {y + th}l{tw} {th}v{bh}l{-tw} {-th}Z" fill="{left}"/>'
+                f'<path d="M{x + tw} {y + th}l{-tw} {th}v{bh}l{tw} {-th}Z" fill="{right}"/></g>')
+
+    for i in range(5):
+        for j in range(5):
+            for k in range(heights[i][j] + 1):
+                x, y = ox + (j - i) * tw, oy + (i + j) * th - k * bh
+                parts.append(cube(x, y, "#2b4a86" if k else "#1b2d52", "#14213f", "#0d1730"))
+    css.append(".lamp{animation:lamp 2.6s ease-in-out infinite alternate;}@keyframes lamp{to{opacity:.45}}")
+    lx, ly = ox, oy + 3 * th
+    parts.append(f'<circle class="lamp" cx="{lx}" cy="{ly + th}" r="62" fill="{AMBER}" opacity=".16"/>')
+    parts.append(cube(lx, ly, "#ffd99a", AMBER, "#b9782a", ' class="lamp"'))
+    # a ray bouncing from the camera to the lantern and off the wall
+    ray = f"M56 110L{lx} {ly + th}L{ox - 4 * tw + 14} {oy + 20}"
+    css.append(".ray{animation:ray 1.4s linear infinite;}@keyframes ray{to{stroke-dashoffset:-20}}")
+    parts.append(f'<path class="ray" d="{ray}" stroke="{ICE}" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="4 6"/>')
+    parts.append(f'<rect x="34" y="98" width="24" height="18" rx="3" stroke="{ICE}" stroke-width="1.6"/>'
+                 f'<path d="M58 103l12 -6v20l-12 -6" stroke="{ICE}" stroke-width="1.6" stroke-linejoin="round"/>')
+    parts.append(T(508, 108, "24 FPS · PATH TRACED", "m", 10.5, STEEL, "end", 2))
+    return "".join(parts), "".join(css)
+
+
+def art_remote(rnd):
+    parts, css = [], []
+    # phone with the big approve button
+    parts.append(f'<rect x="56" y="112" width="118" height="214" rx="18" stroke="{ICE}" stroke-opacity=".6" stroke-width="2"/>')
+    parts.append(T(115, 146, "RUN THIS?", "m", 11, SILVER, "middle", 1.5))
+    css.append(".ok{transform-box:fill-box;transform-origin:center;animation:ok 2.4s ease-out infinite;}"
+               "@keyframes ok{from{transform:scale(1);opacity:.7}to{transform:scale(1.7);opacity:0}}")
+    parts.append(f'<circle class="ok" cx="115" cy="240" r="34" stroke="{ICE}" fill="none"/>')
+    parts.append(f'<circle cx="115" cy="240" r="34" fill="{BLUE}"/>'
+                 f'<path d="M100 240l10 11l20 -23" stroke="{WHITE}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>')
+    # the PC and its allowlist
+    parts.append(f'<rect x="318" y="146" width="190" height="132" rx="10" stroke="{ICE}" stroke-opacity=".6" stroke-width="2"/>')
+    parts.append(f'<path d="M393 278v22M433 278v22M370 300h86" stroke="{ICE}" stroke-opacity=".6" stroke-width="2"/>')
+    css.append(".ln{animation:ln 4.8s ease-in-out infinite;}@keyframes ln{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}")
+    for i, lab in enumerate(["backup.sh", "build.ps1", "lock_pc", "agent: ask"]):
+        parts.append(f'<g class="ln" style="animation-delay:{i * 1.2}s">'
+                     + T(336, 176 + i * 27, "> " + lab, "m", 12.5, ICE) + "</g>")
+    link = "M184 204Q246 128 310 204"
+    parts.append(f'<path d="{link}" stroke="#263a66" stroke-width="2" stroke-dasharray="3 6"/>')
+    for k in range(3):
+        parts.append(f'<circle r="4" fill="{ICE}"><animateMotion path="{link}" dur="2.4s" begin="{k * .8}s" repeatCount="indefinite"/></circle>')
+    parts.append(f'<rect x="232" y="158" width="30" height="24" rx="5" fill="{BG}" stroke="{ICE}"/>'
+                 f'<path d="M238 158v-7a9 9 0 0 1 18 0v7" stroke="{ICE}" stroke-width="2"/>')
+    parts.append(T(247, 112, "END-TO-END ENCRYPTED", "m", 10.5, GREY, "middle", 1.5))
+    return "".join(parts), "".join(css)
+
+
+def art_floss(rnd):
+    parts, css = [], []
+    parts.append(f'<rect x="40" y="94" width="460" height="244" rx="12" fill="{BG}" stroke="#2b4170"/>')
+    parts.append(f'<path d="M40 126H500" stroke="{LINE}"/>')
+    for i in range(3):
+        parts.append(f'<circle cx="{60 + i * 15}" cy="110" r="4" fill="{STEEL}"/>')
+    parts.append(T(116, 114, "$ candyfloss wikipedia.org", "m", 11.5, ICE))
+    css.append(".bl{animation:bl 5s ease-in-out infinite both;}"
+               "@keyframes bl{0%{opacity:0}12%,88%{opacity:1}100%{opacity:0}}")
+    blocks = [(56, 140, 428, 22, DEEP), (56, 174, 112, 148, "#14213f"), (182, 174, 180, 10, STEEL),
+              (182, 194, 164, 10, STEEL), (182, 214, 172, 10, STEEL), (376, 174, 108, 66, BLUE),
+              (182, 244, 146, 34, "#1b2d52"), (182, 292, 302, 10, STEEL), (182, 312, 240, 10, STEEL)]
+    for i, (x, y, w, h, c) in enumerate(blocks):
+        parts.append(f'<rect class="bl" x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{c}" '
+                     f'style="animation-delay:{i * .18:.2f}s"/>')
+    for i in range(6):
+        parts.append(f'<rect x="68" y="{190 + i * 21}" width="{rnd.randint(52, 88)}" height="7" rx="3" fill="{ICE}" opacity=".45"/>')
+    parts.append(f'<path d="M418 192l26 15l-26 15Z" fill="{WHITE}"/>')
+    css.append(".cur{animation:rec 1s steps(1) infinite;}")
+    parts.append(f'<rect class="cur" x="306" y="103" width="7" height="14" fill="{ICE}"/>')
+    return "".join(parts), "".join(css)
+
+
 POSTERS = [
     dict(slug="cortex-council", starring="CHATGPT · GEMINI · CLAUDE · LOCAL MODELS", repo="Cortex-Council", title="CORTEX COUNCIL", genre="MULTI-AGENT · TS",
          tagline="An AI parliament. Models debate, an Architect approves, every step gets audited.",
@@ -645,6 +725,15 @@ POSTERS = [
     dict(slug="followsing", starring="DEMUCS · WHISPERX · WEB AUDIO · YOUR VOICE", repo="followsing", title="FOLLOWSING", genre="AUDIO DSP · REACT",
          tagline="Karaoke where the music follows the singer, not the other way round.",
          cta="Demucs · WhisperX", art=art_sing, glow="#2152b8"),
+    dict(slug="voxfilm", starring="EMBREE · OPEN IMAGE DENOISE · FFMPEG", repo="voxfilm", title="VOXFILM", genre="RENDERER · C++",
+         tagline="A path-traced renderer for voxel films. Write the shots in C++, get frames or an MP4.",
+         cta="shots in C++", art=art_voxel, glow="#2546b8"),
+    dict(slug="heyremote", starring="YOUR PHONE · YOUR PC · HEYAGENT", repo="HeyRemote", title="HEYREMOTE", genre="REMOTE · PYTHON",
+         tagline="Run your PC's allowed scripts and AI agents from your phone. No cloud between.",
+         cta="pip install heyremote", art=art_remote, glow="#1f5fd0"),
+    dict(slug="candyfloss", starring="BLITZ · STYLO · TAFFY · PARLEY", repo="CandyFloss", title="CANDYFLOSS", genre="BROWSER · RUST",
+         tagline="A memory-light terminal web browser with real page layout and no JavaScript.",
+         cta="Windows · Linux", art=art_floss, glow="#3a3fb8"),
 ]
 
 
